@@ -1,0 +1,29 @@
+<html>
+  <head>
+    <title>temu Reddit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+       <img src="reddit.png">
+      <input id="searchInput" type="text" placeholder="search">
+    </header>
+    <main>
+
+      <h1>Temu Reddit Posts</h1>
+<section id="newPost">
+     
+      <form id="newPostForm">
+        <input id="title" placeholder="title" required />
+        <input id="postSubreddit" placeholder="Subreddit name pls" required>
+        <textarea id="description" placeholder="write sum short?"></textarea>
+        <button type="submit">Post!</button>
+      </form>
+      </section>
+
+      <div id="posts"></div>
+
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
